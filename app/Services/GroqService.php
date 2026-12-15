@@ -37,7 +37,8 @@ class GroqService
             'Authorization' => 'Bearer ' . $apiKey,
             'Content-Type' => 'application/json'
         ])->post('https://api.groq.com/openai/v1/chat/completions', [
-            'model' => 'llama-3.3-70b-versatile',
+            //'model' => 'llama-3.3-70b-versatile',
+            'model' => 'openai/gpt-oss-120b',
             'messages' => [
                 [
                     'role' => 'user',
